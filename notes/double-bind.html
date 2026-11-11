@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Soumil Hooda">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+  <meta name="description" content="Notes on semiconductor supply chains, financing and custom HBM.">
+  <title>Double Bind</title>
+  <link rel="stylesheet" href="../stylesheet.css?v=12">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png?v=2">
+</head>
+<body>
+  <div class="page">
+    <header class="hero prose">
+      <div class="hero-top">
+        <div class="hero-text">
+          <h1 class="name">Double Bind</h1>
+        </div>
+      </div>
+    </header>
+    <main class="prose">
+      <article aria-label="Double Bind running note">
+        <p>Working out of Ahmedabad for the last few weeks I have been noticing a lot of Korean presence around my neighbourhood (even the gym :0). Micron’s packaging plant is down the road and Simmtech (a Korean substrate maker) is setting up close to it (Micron being its third-largest customer after Samsung and SK Hynix (imagine a world where SF and SKH open shop here! Fabs and not just OSATs)), with Hanmi (a Korean process equipment manufacturer, best known for its TC bonders (exciting news for potential HBM production in India someday)) planning on-site technical support for their equipment. Felt like a very Citrini Analyst 3 moment, on-the-ground research without actually having to go anywhere.</p>
+        <p>Away from work, I spent a great deal of the last two weeks reading about historical cases of debt versus equity issuance out of interest (think RJR Nabisco, J.Crew and Hertz), mostly as someone who never had to think about it before. When I wrote last, I was biased, and judging borrowing a bit too binarily, purely on the basis of availability. I see it going this way forward: they’ll go public, and when they can’t issue more debt they’ll issue convertibles, and when they can’t issue more convertibles they’ll issue prefs, and when they can’t issue more prefs they’ll issue common. Hertz tried selling common while sat in bankruptcy, so there is always something further down the list! Haha. The markets took a lot over the last year, and I quote <a href="https://www.economist.com/business/2026/09/30/the-era-of-speedball-capitalism-has-dawned" target="_blank" rel="noopener noreferrer">the Economist</a> on this:</p>
+        <blockquote class="quotation"><p>In the past year American markets have digested the largest-ever initial public offering (SpaceX), equity raise by a public company (Google) or a foreign firm (SK Hynix), private-funding round (OpenAI) and private-debt deal (Broadcom), as well as most of the biggest bond issue in history (Amazon). There was the first $1trn exchange-traded fund, or ETF (Vanguard), a record-breaking cash pile (Berkshire Hathaway) and stock-buyback programme (Nvidia), and the consummation of the largest-ever leveraged buyout (Electronic Arts). Then there are the enormous mergers in railways (Union Pacific and Norfolk Southern), utilities (NextEra and Dominion Energy) and media (Paramount and Warner Bros Discovery)—the last of which led, this week, to the largest ever junk-bond offering, beating a record set only last week (SoftBank). New markets have been created out of thin air (for compute) or become much bigger (for predictions). Worries about massive corporate scandals (First Brands) and hedge-fund blow-ups (Situational Awareness), which would have once occupied investors’ attention for months, are steamrollered by the relentless, totalising and extraordinarily flexible machine that is American finance.</p></blockquote>
+        <p>So the money just becomes more expensive as we go deeper in this cycle and each step gives away a bit more of the upside. Which perhaps explains why the equity fell 23-41% while the liquidity itself looked mostly fine.</p>
+        <p>I also wish to offer my two cents on the recent murmurs on custom HBM4 base dies. The murmurs go: Micron/SK Hynix are currently priced at 3 to 4.5x forward earnings, which is similar to earlier times in the memory cycle (circa 2018) when memory was more commodity like, but a base die that is co-designed and taped-out for a particular accelerator cannot be sold on the spot market. Once the PHY and the pin-map are settled at customer end, which is usually 24-ish months before production, a re-spin is no longer a viable economic option without substantial engineering rework. Anyone who has sat through a respin on the accelerator end will agree! This would indicate mis-pricing of the technology (that is non-commodity like, and under-priced). But the murmurs are rather more certain about it than I would be (I have even seen the term “engineering impossibility” used, which is not something I would ever sign off. Especially in the age of AI-assisted hardware design bringup).</p>
+        <p>HBM4 itself is a JEDEC standard (JESD270-4), Micron’s HBM4 base die is made in-house, and the foundry-made custom base die arrives with HBM4E in 2027 (alongside a standard version!). I also want to call out that customisation reduces substitutability in both directions. Pricing power creation here depends on which party in the deal has more valuable alternatives and who eventually bears the consequences of demand uncertainty.</p>
+        <p>A stack built for accelerator design A cannot be (immediately, or let me use - easily) redirected to accelerator B. If a customer reneges or say the delivery timelines slip by even a quarter or two, the memory suddenly has no home to go to. A problem that does not exist in commodity markets as such. Hardware that only works for one customer is actually rather poor collateral for whoever lends against it. J.Crew’s lenders found out that collateral is not always where you left it, so the more custom the silicon gets, the more of it (probably) gets funded further down that list.</p>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

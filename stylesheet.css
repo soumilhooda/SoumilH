@@ -462,3 +462,23 @@ section {
     filter: grayscale(0%);
   }
 }
+
+/* Long-form quotations: lighter than body text */
+blockquote.quotation {
+  display: block;
+  margin: 22px 0;
+  padding: 2px 0 2px 16px;
+  border-left: 2px solid var(--line);
+  color: #6d747e;
+  background: transparent;
+}
+
+blockquote.quotation p {
+  margin: 6px 0;
+  color: inherit;
+  font-size: 14px;
+  line-height: 1.72;
+}
+
+blockquote.quotation > :first-child { margin-top: 0; }
+blockquote.quotation > :last-child { margin-bottom: 0; }
