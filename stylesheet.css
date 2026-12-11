@@ -36,11 +36,11 @@ a:hover { text-decoration-color: currentColor; }
 .hero-links a { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; color: var(--muted); }
 .hero-links a:hover, .hero-links a:focus-visible { color: var(--ink); }
 .hero-links svg { width: 1.15rem; height: 1.15rem; fill: currentColor; }
-.section, .section-menu { margin-top: 2.5rem; }
-.section-menu { display: grid; justify-items: start; gap: .3rem; }
-.section-menu a { display: inline-flex; align-items: center; gap: .75rem; padding: .25rem 0; text-decoration: none; }
-.section-menu a::before { content: ''; width: .32rem; height: .32rem; border-radius: 50%; background: #8d9387; }
-.section-menu a:hover { text-decoration: underline; }
+.section { margin-top: 2.5rem; }
+.section-menu { display: flex; align-items: baseline; gap: .65rem; margin-top: 2rem; }
+.section-menu a { padding: .3rem 0; font-weight: 500; text-decoration: none; }
+.section-menu span { color: #92938c; }
+.section-menu a:hover, .section-menu a:focus-visible { text-decoration: underline; }
 .home-link { font-size: .88rem; color: var(--muted); }
 [hidden] { display: none !important; }
 .news { padding: 0; list-style: none; }

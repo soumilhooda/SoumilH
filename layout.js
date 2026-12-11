@@ -10,16 +10,23 @@ function enableSectionNavigation() {
     const link = document.createElement("a");
     link.href = "#" + section.id;
     link.textContent = section.querySelector("h2").textContent;
+    if (menu.childElementCount) {
+      const separator = document.createElement("span");
+      separator.textContent = "/";
+      separator.setAttribute("aria-hidden", "true");
+      menu.append(separator);
+    }
     menu.append(link);
   }
   const home = document.createElement("a");
   home.href = "#home";
   home.className = "home-link";
   home.textContent = "← Soumil Hooda";
-  hero.after(menu, home);
+  hero.querySelector(".hero-links").before(menu);
+  hero.after(home);
   function display(moveFocus) {
     const active = sections.find(section => "#" + section.id === location.hash);
-    hero.hidden = menu.hidden = Boolean(active);
+    hero.hidden = Boolean(active);
     home.hidden = !active;
     for (const section of sections) section.hidden = section !== active;
     if (moveFocus) {
